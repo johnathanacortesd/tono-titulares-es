@@ -1,0 +1,2 @@
+﻿modelo_a,modelo_b,solo_a_acierta,solo_b_acierta,p_valor
+TF-IDF + regresión logística,Claude Haiku (zero-shot),144,116,0.09384822048623297

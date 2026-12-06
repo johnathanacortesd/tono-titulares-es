@@ -1,0 +1,3 @@
+﻿modelo_a,modelo_b,solo_a_acierta,solo_b_acierta,p_valor
+"Claude Haiku (few-shot, 15 ejemplos)",TF-IDF + regresión logística,132,109,0.15629655502078987
+"Claude Haiku (few-shot, 15 ejemplos)",Claude Haiku (zero-shot),72,21,1.038718637121377e-07
